@@ -12,4 +12,4 @@ The directory structure for the parents and children should look something like 
     |__ generateprice
     |__ shoppingcart
 
-and then adjust the file paths found in bookstore/settings.gradle to point to the root of each of those projects
+You will then also need to adjust the file paths found in bookstore/settings.gradle to point to the root of each of those projects on your machine
